@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+    <meta name="description" content="A static Netflix clone built with HTML, CSS, and JS.">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar glass" id="navbar">
+        <a href="index.html" class="nav-logo">NETFLIX</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="tvshows.html">TV Shows</a>
+            <a href="movies.html">Movies</a>
+        </div>
+        <div class="nav-right">
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="searchInput" class="search-input" placeholder="Titles, people, genres...">
+                <div id="searchDropdown" class="search-dropdown"></div>
+            </div>
+            <button id="signOutBtn" class="sign-out-btn glass">Sign Out</button>
+        </div>
+    </nav>
+
+    <!-- Banner -->
+    <header class="banner" id="banner">
+        <div id="banner-iframe-container" class="banner-iframe-container"></div>
+        <div class="banner-content">
+            <h1 class="banner-title" id="bannerTitle">Loading...</h1>
+            <div class="banner-buttons">
+                <button class="banner-button play"><i class="fa-solid fa-play"></i> Play</button>
+                <button class="banner-button glass"><i class="fa-solid fa-circle-info"></i> More Info</button>
+            </div>
+            <p class="banner-description" id="bannerDesc"></p>
+        </div>
+    </header>
+
+    <!-- Rows container -->
+    <main id="rows-container">
+        <!-- Rows will be injected here dynamically -->
+    </main>
+
+    <!-- Search container -->
+    <main id="search-container" class="search-results-grid" style="display: none;">
+        <!-- Search results will be injected here dynamically -->
+    </main>
+
+    <!-- Trailer Modal -->
+    <div id="trailerModal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="modalCloseBtn" class="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div id="modalVideo" class="modal-video-container"></div>
+            <div class="modal-info">
+                <h2 id="modalTitle" class="modal-title"></h2>
+                <p id="modalDesc" class="modal-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-title"><a href="#">Questions? Contact us.</a></p>
+            <div class="footer-links">
+                <a href="#">FAQ</a>
+                <a href="#">Help Center</a>
+                <a href="#">Account</a>
+                <a href="#">Media Center</a>
+                <a href="#">Investor Relations</a>
+                <a href="#">Jobs</a>
+                <a href="#">Ways to Watch</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy</a>
+                <a href="#">Cookie Preferences</a>
+                <a href="#">Corporate Information</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <p class="footer-country">Netflix India</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="js/firebase-config.js"></script>
+    <script type="module" src="js/auth.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

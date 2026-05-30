@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - Login</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="login-body">
+    <nav class="login-nav">
+        <a href="#" class="login-nav-logo">NETFLIX</a>
+    </nav>
+    <div class="auth-container">
+        <div class="auth-box">
+            <h1 id="authTitle">Sign In</h1>
+            <p id="errorMsg" class="error-msg"></p>
+            <form id="authForm" class="auth-form">
+                <div class="input-group">
+                    <input type="email" id="email" class="auth-input" placeholder=" " required>
+                    <label for="email">Email or phone number</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" id="password" class="auth-input" placeholder=" " required>
+                    <label for="password">Password</label>
+                </div>
+                <button type="submit" id="submitBtn" class="auth-submit">Sign In</button>
+            </form>
+            <button id="googleBtn" class="google-submit"><i class="fa-brands fa-google"></i> Sign In with Google</button>
+            <div class="auth-switch">
+                <span id="switchText">New to Netflix?</span> <span id="switchBtn">Sign up now.</span>
+            </div>
+            <p style="color: #8c8c8c; font-size: 0.85rem; margin-top: 15px; line-height: 1.4;">This page is protected by Google reCAPTCHA to ensure you're not a bot. <a href="#" style="color:#0071eb; text-decoration:none;">Learn more.</a></p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="js/firebase-config.js"></script>
+    <script type="module" src="js/auth.js"></script>
+</body>
+</html>
